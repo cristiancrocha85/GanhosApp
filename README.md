@@ -1,1 +1,1 @@
-Campanha FC – instaladores
+Ganhos App – instaladores
